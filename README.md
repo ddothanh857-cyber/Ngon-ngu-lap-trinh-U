@@ -7,4 +7,4 @@ print {
 }
 end
 cach chay:
-python Ngon_ngu.py Ten_file.U
+python Ngon_ngu.py Ten_file.u
